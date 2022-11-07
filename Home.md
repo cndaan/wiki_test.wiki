@@ -1,4 +1,4 @@
 <!-- hasConfig -->
 Welcome to the wiki_test wiki!
 
-test
+test 2
