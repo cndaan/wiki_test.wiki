@@ -1,5 +1,5 @@
 <!-- hasConfig --><!-- doNotPublish -->
-# Publishing wiki pages to static pages
+# Publishing wiki pages to static pagestest
 This page explains how deployment to static pages is done and contains the configuration files used for deployment.
 
 ## Publishing steps.
