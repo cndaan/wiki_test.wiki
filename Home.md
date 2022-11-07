@@ -1,7 +1,3 @@
-<!-- hasConfig -->
-Welcome to the wiki_test wiki!
-
-test
 <!-- hasConfig --><!-- doNotPublish -->
 # Publishing wiki pages to static pages
 This page explains how deployment to static pages is done and contains the configuration files used for deployment.
