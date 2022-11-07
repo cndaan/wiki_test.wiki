@@ -1,6 +1,6 @@
 # Welcome
 
-With this page you are welcomed to the published wiki.
+With this page you are welcomed to the published wiki. Testing
 
 This pages shows you around the published documentation.
 
