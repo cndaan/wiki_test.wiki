@@ -37,7 +37,7 @@ Welcome.md
 this code block contains the mkdocs config as used by the pipeline
 
 ```mkdocs.yml
-site_name: Publishing a github wiki as site
+site_name: Wiki test site
 site_url: https://wiki.daantoes.eu/
 theme:
   name: readthedocs
