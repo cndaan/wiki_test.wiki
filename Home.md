@@ -40,7 +40,7 @@ this code block contains the mkdocs config as used by the pipeline
 site_name: Wiki test site
 site_url: https://wiki.daantoes.eu/
 theme:
-  name: readthedocs
+  name: mkdocs
 plugins:
   search: {}
 markdown_extensions:
