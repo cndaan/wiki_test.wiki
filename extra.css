@@ -12,6 +12,11 @@ body {
     font-size: 20px;
 } */
 
+/* Tekst in nav bar */
+.wy-menu-vertical a {
+    background: white;
+}
+
 .wy-side-nav-search {
     background: white;
 }
