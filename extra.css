@@ -27,6 +27,8 @@ body {
 
 .wy-nav-content-wrap {
     background: white;
+    margin: auto;
+    width: auto;
 }
 
 .wy-body-for-nav {
