@@ -39,6 +39,7 @@ this code block contains the mkdocs config as used by the pipeline
 ```mkdocs.yml
 site_name: Wiki test site
 site_url: https://wiki.daantoes.eu/
+extra_css: [extra.css]
 theme:
   name: readthedocs
 plugins:
