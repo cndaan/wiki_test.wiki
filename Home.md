@@ -44,6 +44,7 @@ site_url: https://wiki.daantoes.eu/
 extra_css: [extra.css]
 theme:
   name: readthedocs
+  logo:  images\kisspng-arcadis-logo-company-consultant-bristol-engineering-icon-5b0ce0cfd852c4.5657354415275706398861.png
 plugins:
   search: {}
 markdown_extensions:

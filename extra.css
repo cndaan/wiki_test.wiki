@@ -2,10 +2,10 @@ body {
     background-color: white;
 }
 
-h1 {
+/* h1 {
     color: orange;
     text-align: center;
-}
+} */
 
 /* p {
     font-family: verdana;
@@ -13,15 +13,15 @@ h1 {
 } */
 
 .wy-side-nav-search {
-    background: #f18100;
+    background: #f17400ee;
 }
 
 .wy-nav-side {
-    background: #f18100;
+    background: #f17400ee;
 }
 
 .rst-versions .rst-current-version {
-    background: #f18100;
+    background: #f17400ee;
 }
 
 /* .rst-versions {
