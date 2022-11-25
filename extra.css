@@ -16,6 +16,18 @@ body {
     background: white;
 }
 
+.wy-nav-content {
+    background: white;
+}
+
+.wy-nav-content-wrap {
+    background: white;
+}
+
+.wy-body-for-nav {
+    background: white;
+}
+
 .wy-nav-side {
     background: #f17400ee;
 }
