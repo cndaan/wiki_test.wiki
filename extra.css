@@ -12,11 +12,18 @@ h1 {
     font-size: 20px;
 } */
 
-#wy-side-nav-search {
-    text-align: center;
-    color: red;
+.wy-side-nav-search {
+    background: #f18100;
 }
 
-.rst-versions {
-    border-top: solid 10px #f18100;
+.wy-nav-side {
+    background: #f18100;
 }
+
+.rst-versions .rst-current-version {
+    background: #f18100;
+}
+
+/* .rst-versions {
+    border-top: solid 10px #f18100;
+} */
