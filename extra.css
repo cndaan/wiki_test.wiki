@@ -27,8 +27,7 @@ body {
 
 .wy-nav-content-wrap {
     background: white;
-    margin: auto;
-    width: auto;
+    margin-right: 300px
 }
 
 .wy-body-for-nav {
@@ -41,6 +40,23 @@ body {
 
 .rst-versions .rst-current-version {
     background: #f17400ee;
+}
+
+@media only screen and (min-width: 76.25em) {
+    .md-main__inner {
+        max-width: none;
+    }
+
+    .md-sidebar--primary {
+        left: 0;
+    }
+
+    .md-sidebar--secondary {
+        right: 0;
+        margin-left: 0;
+        -webkit-transform: none;
+        transform: none;
+    }
 }
 
 /* .rst-versions {
