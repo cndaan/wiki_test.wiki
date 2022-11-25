@@ -34,7 +34,9 @@ Welcome.md
 
 ## mkdocs config
 
-this code block contains the mkdocs config as used by the pipeline
+This code block contains the mkdocs config as used by the pipeline
+
+extra.css file is being used to edit some of the styling of the page
 
 ```mkdocs.yml
 site_name: Wiki test site
