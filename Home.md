@@ -44,7 +44,6 @@ site_url: https://wiki.daantoes.eu/
 extra_css: [extra.css]
 theme:
   name: readthedocs
-  logo:  images\kisspng-arcadis-logo-company-consultant-bristol-engineering-icon-5b0ce0cfd852c4.5657354415275706398861.png
 plugins:
   search: {}
 markdown_extensions:
@@ -78,7 +77,7 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
   "responseOverrides": {
     "401": {
       "statusCode": 302,
-      "redirect": "/login?post_login_redirect_uri=.referrer"
+      "redirect": "/.auth/login/aad"
     },
     "404": {
       "rewrite": "/",
@@ -101,6 +100,10 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
     },
     {
       "route": "/shielded/*",
+      "allowedRoles": ["authenticated"]
+    },
+    {
+      "route": "/*",
       "allowedRoles": ["authenticated"]
     }
   ]
