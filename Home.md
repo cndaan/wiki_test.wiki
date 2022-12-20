@@ -63,50 +63,18 @@ If you want to lock down your static web app, see [Lock down static web app](#lo
 
 ```staticwebapp.config.json
 {
-  "auth": {
-    "identityProviders": {
-      "azureActiveDirectory": {
-        "registration": {
-          "openIdIssuer": "https://login.microsoftonline.com/5a28d501-e387-4933-85a1-f16373fdd0f9/v2.0",
-          "clientIdSettingName": "AZUREAD_CLIENT_ID",
-          "clientSecretSettingName": "AZUREAD_CLIENT_SECRET"
-        }
-      }
-    }
-  },
-  "responseOverrides": {
-    "401": {
-      "statusCode": 302,
-      "redirect": "/.auth/login/aad"
-    },
-    "404": {
-      "rewrite": "/",
-      "statusCode": 404
-    }
-  },
-  "routes":[
-    {
-      "route": "/login",
-      "allowedRoles": ["anonymous"],
-      "rewrite": "/.auth/login/github"
-    },    
-    {
-      "route": "/.auth/*",
-      "allowedRoles": ["anonymous"]
-    },
-    {
-      "route": "/logout",
-      "redirect": "/.auth/logout"
-    },
-    {
-      "route": "/shielded/*",
-      "allowedRoles": ["authenticated"]
-    },
+  "routes": [
     {
       "route": "/*",
       "allowedRoles": ["authenticated"]
     }
-  ]
+  ],
+  "responseOverrides": {
+    "401": {
+      "statusCode": 302,
+      "redirect": "/.auth/login/aad"
+    }
+  }
 }
 ```
 
